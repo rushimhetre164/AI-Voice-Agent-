@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"> 
+  <style>
+    body { 
+      width: 250px; 
+      padding: 20px; 
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+      text-align: center; 
+      background-color: #ffffff;
+      margin: 0;
+    }
+    .card {
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #e0e0e0;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    }
+    h3 { margin-top: 0; color: #202124; font-size: 16px; }
+    
+    #status-box {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 15px 0;
+    }
+
+    /* Status Colors */
+    .sleeping { color: #5f6368; }
+    .awake { 
+      color: #1a73e8; 
+      background-color: #e8f0fe;
+      border-color: #1a73e8;
+    }
+    .offline { color: #d93025; background-color: #fce8e6; }
+
+    #hint { font-size: 12px; color: #70757a; font-style: italic; }
+  </style>
+</head>
+<body>
+  <div class="card" id="main-card">
+    <h3>Agent Control</h3>
+    <div id="status-box" class="sleeping">
+      Connecting...
+    </div>
+    <div id="hint">Say "Hey Agent" to begin</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
